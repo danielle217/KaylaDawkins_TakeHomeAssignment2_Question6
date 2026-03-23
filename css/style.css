@@ -1,3 +1,4 @@
+/* Style for the quote generator */
 html {
     font-family: Arial, sans-serif;
     text-align: center;
@@ -9,6 +10,7 @@ html {
     align-items: center;
 }
 
+/* Style for the quote button and textarea */
 .quoteBtn {
    display: grid;
    grid-template-rows: auto 1fr;
@@ -18,12 +20,14 @@ html {
    place-items: center;
 }
 
+/* Style for the button and quote display */
 #Btn {
     background-color: rgb(86, 221, 255);
     padding: 10px 20px;
     cursor: pointer;
 }
 
+/* Style for the quote display area */
 #quote {
     background-color: rgb(86, 221, 255);
     width: 100%;

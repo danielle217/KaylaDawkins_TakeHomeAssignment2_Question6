@@ -1,3 +1,4 @@
+// Array of famous quotes
 const quotes = [
     "'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.' — Pride and Prejudice by Jane Austen",
     "'Just keep swimming.' — Finding Nemo",
@@ -11,6 +12,7 @@ const quotes = [
     "'It is never too late to be what you might have been.' — George Eliot"
 ]
 
+// Event listener for the quote button
 const quoteBtn = document.getElementById('Btn');
 quoteBtn.addEventListener('click', () => {
     const randomIndex = Math.floor(Math.random() * quotes.length);
